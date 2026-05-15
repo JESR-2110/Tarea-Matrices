@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Matrices.vcxproj" Id="ecd7fd7f-ff4e-4602-9c0b-fad2d9f8bd06" />
+</Solution>
