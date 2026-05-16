@@ -74,7 +74,7 @@ int main() {
             int col = readInt();
 
             if (row < 0 || row >= matrix->getRows() || col < 0 || col >= matrix->getColumns()) {
-                cout << "Error: fila o columna invalida, la operacion no puede realizarse." << endl;
+                cout << "Error: fila o columna invalida" << endl;
             }
             else {
                 cout << "Valor en (" << row << ", " << col << "): " << matrix->getValue(row, col) << endl;
@@ -90,7 +90,7 @@ int main() {
             int value = readInt();
 
             if (row < 0 || row >= matrix->getRows() || col < 0 || col >= matrix->getColumns()) {
-                cout << "Error: fila o columna invalida, la operacion no puede realizarse." << endl;
+                cout << "Error: fila o columna invalida" << endl;
             }
             else {
                 matrix->setValue(row, col, value);
@@ -137,7 +137,7 @@ int main() {
             int row = readInt();
 
             if (row < 0 || row >= matrix->getRows()) {
-                cout << "Error: fila invalida, la operacion no puede realizarse." << endl;
+                cout << "Error: fila invalida." << endl;
             }
             else if (matrix->getRows() == 1) {
                 cout << "Error: no se puede eliminar la unica fila restante." << endl;
@@ -153,7 +153,7 @@ int main() {
             int col = readInt();
 
             if (col < 0 || col >= matrix->getColumns()) {
-                cout << "Error: columna invalida, la operacion no puede realizarse." << endl;
+                cout << "Error: columna invalida." << endl;
             }
             else if (matrix->getColumns() == 1) {
                 cout << "Error: no se puede eliminar la unica columna restante." << endl;
