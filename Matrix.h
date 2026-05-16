@@ -4,7 +4,7 @@
 
 using std::runtime_error;
 using std::cout;
-using std::;
+using std::endl;
 
 template <typename E>
 class Matrix {
@@ -23,8 +23,10 @@ public:
 		matrix = new E * [rows];
 		for (int i = 0; i < rows; i++) {
 			matrix[i] = new E[columns];
+			for (int j = 0; j < columns; j++) {
+				matrix[i][j] = 0;
+			}
 		}
-
 	}
 
 	~Matrix() {
@@ -88,7 +90,7 @@ public:
 		matrix = transposeMatrix;
 		int r = rows;
 		rows = columns;
-		columns = temp;
+		columns = r;
 	}
 
 	void addRow(E value) {
